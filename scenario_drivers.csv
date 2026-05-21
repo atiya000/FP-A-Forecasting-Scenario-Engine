@@ -1,0 +1,8 @@
+assumption,value
+cogs_pct,0.42
+opex_pct,0.28
+tax_rate,0.24
+capex_pct,0.04
+dso_days,35.0
+dpo_days,25.0
+inventory_days,20.0

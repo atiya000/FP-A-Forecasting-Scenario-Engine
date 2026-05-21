@@ -1,0 +1,4 @@
+scenario,price_delta_pct,volume_delta_pct,demand_shock_pct,promo_lift_pct
+base,0.0,0.0,0.0,0.0
+best,0.02,0.05,0.0,0.01
+worst,-0.01,-0.03,-0.08,-0.01
